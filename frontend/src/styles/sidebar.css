@@ -1,0 +1,32 @@
+.fixed-sidebar {
+  width: 250px; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  z-index: 1030;
+  overflow-y: auto;
+}
+
+.active-sidebar {
+  background-color: rgba(199, 224, 224, 0.2);
+  border-left: 4px solid #dbdee2;
+}
+
+.hover-effect:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.main-content{
+  margin-left:250px;
+}
+    
+
+
+@media screen and (max-width:991px){
+  .main-content{
+    margin-left: 0px;
+  }
+}
